@@ -60,3 +60,7 @@ In a Blueprint, pass the wall's hit result and your leak settings to **Add Leak 
 ## Known limitation
 
 Rim overflow may behave incorrectly on large containers.
+
+## License
+
+Licensed under [Apache 2.0](LICENSE). See [NOTICE](NOTICE) for attribution. Both files are included in the plugin ZIP.
